@@ -1,27 +1,8 @@
 {
- "updatedAt": "2026-12-15T14:59:03.238Z",
+ "updatedAt": "2026-12-16T09:13:17.160Z",
  "source": "서울 열린데이터광장 · 서울시 문화행사 정보, 서울시립미술관 전시 정보",
- "count": 116,
+ "count": 115,
  "items": [
-  {
-   "title": "[노화랑]최병철 개인전 [숲은 빛나고 있다.]",
-   "category": "전시/미술",
-   "gu": "종로구",
-   "place": "노화랑 1,2층 전시장",
-   "org": "기타",
-   "start": "2026-12-02",
-   "end": "2026-12-15",
-   "fee": "무료",
-   "free": true,
-   "target": "누구나",
-   "artist": "",
-   "desc": "",
-   "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=6e46e6f8f4384b759591ec214dbb14d6&thumb=Y",
-   "link": "https://rhogallery.com/ko/",
-   "lat": 37.5748603162364,
-   "lng": 126.984085733694,
-   "source": "cultural"
-  },
   {
    "title": "와이아트갤러리 기획전 [Latent]",
    "category": "전시/미술",
